@@ -1,0 +1,37 @@
+table {
+  border-collapse: collapse;
+  border: 1px solid black;
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+thead {
+  background-color: #eaecf0;
+}
+
+tr,
+td {
+  margin: 1rem;
+  text-align: center;
+  border: 1px solid rgb(160 160 160);
+}
+
+th {
+  padding: 0 1rem;
+  border: 1px solid rgb(160 160 160);
+}
+
+td.wimg {
+  border: none;
+}
+
+img {
+  width: 60px;
+  height: 40px;
+}
+
+.wimg {
+  display: flex;
+  flex-direction: column;
+}
